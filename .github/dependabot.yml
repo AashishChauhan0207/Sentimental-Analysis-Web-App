@@ -1,0 +1,15 @@
+# Dependabot version updates (https://docs.github.com/code-security/dependabot/working-with-dependabot/dependabot-options-reference)
+# Security fixes are raised separately as soon as an advisory is published (Settings > Code security).
+version: 2
+updates:
+  - package-ecosystem: "pip"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+      timezone: "Asia/Kolkata"
+    open-pull-requests-limit: 5
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
+    labels: ["dependencies"]
